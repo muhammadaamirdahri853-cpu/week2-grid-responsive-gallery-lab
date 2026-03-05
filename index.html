@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!--
+  Week 2 Demo Project
+  Topic: CSS Grid & Responsive Design
+  This file demonstrates:
+  - Grid template areas
+  - Responsive units (rem, %, em)
+  - Media queries
+  - Responsive photo gallery layout
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Makes layout responsive on mobile devices -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Photo Gallery | CSS Grid Demo</title>
+
+  <!-- Linking external CSS file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Page layout container using CSS Grid -->
+  <div class="layout">
+
+    <!-- Header area -->
+    <header class="header">
+      <h1>Photo Gallery</h1>
+      <p>CSS Grid & Responsive Design Demo</p>
+    </header>
+
+    <!-- Navigation area -->
+    <nav class="nav">
+      <a href="#">Home</a>
+      <a href="#">Gallery</a>
+      <a href="#">About</a>
+    </nav>
+
+    <!-- Main content area -->
+    <main class="main">
+      <h2>Responsive Grid Gallery</h2>
+
+      <!-- Gallery grid -->
+      <section class="gallery">
+
+        <!-- Each image is a grid item -->
+        <figure class="card">
+          <img src="assets/images/img1.jpg" alt="Mountain landscape" />
+          <figcaption>Mountain</figcaption>
+        </figure>
+
+        <figure class="card">
+          <img src="assets/images/img2.jpg" alt="Beach sunset" />
+          <figcaption>Beach</figcaption>
+        </figure>
+
+        <figure class="card">
+          <img src="assets/images/img3.jpg" alt="Forest trees" />
+          <figcaption>Forest</figcaption>
+        </figure>
+
+        <figure class="card">
+          <img src="assets/images/img4.jpg" alt="City skyline" />
+          <figcaption>City</figcaption>
+        </figure>
+
+        <figure class="card">
+          <img src="assets/images/img5.jpg" alt="River view" />
+          <figcaption>River</figcaption>
+        </figure>
+
+        <figure class="card">
+          <img src="assets/images/img6.jpg" alt="Desert road" />
+          <figcaption>Desert</figcaption>
+        </figure>
+
+      </section>
+    </main>
+
+    <!-- Footer area -->
+    <footer class="footer">
+      <p>© 2026 Web Development Class — CSS Grid Demo</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
